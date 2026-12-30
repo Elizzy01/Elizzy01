@@ -1,65 +1,42 @@
-
-
-<!--
-**Elizzy01/Elizzy01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile. -->
-
-<h2 align="center">Hello there<img src = "https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width = 30px></h2>
-
-<!-- Animation Typing -->
+## Hi, I'm Elizabeth Ogunmola 👋
 
 <p align="center">
   <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1100&width=500&lines=I'm+Elizabeth+Ogunmola.;I'm+a+Developer,+Cloud+enthusiast.;"></a>
 </p>
 
-<!-- Animation Typing: END -->
+<img src="https://user-images.githubusercontent.com/105108549/190127191-945c97b4-f2e8-47fe-b1da-ff678d31c0ed.gif" height="290px" />
 
+I'm a cloud and DevOps engineer in Lagos, Nigeria, and a Computer Science student at the University of Lagos. I like building pipelines that catch problems before they reach production, and I write up what I learn so others can follow along.
 
+📄 **[View my CV](https://github.com/Elizzy01/Elizzy01/blob/main/Elizabeth_Ogunmola_Resume.pdf)**
 
+### What I'm interested in
 
-<!--Image Gif-->
-<img  src="https://user-images.githubusercontent.com/105108549/190127191-945c97b4-f2e8-47fe-b1da-ff678d31c0ed.gif" height="290px" />
+I like building systems that are reliable, secure and scalable, especially in:
 
-<!-- About me section -->
+- Cloud infrastructure and distributed systems
+- DevOps and infrastructure automation
+- Backend engineering and system design
+- Cloud security and Zero Trust Architecture
 
-<h2>⚡️ About Me</h2>
+I enjoy finding out how systems work behind the scenes and automating the repetitive parts, like a pipeline that stops a deploy before a bad IAM policy reaches production.Update profile README
 
-<ul>
-  <li>✨ I’m Elizabeth Ogunmola </li>
-  
-  <li>👨‍💻 I am a tech enthusiast looking out and connecting with individuals in the tech ecosystem to make it a better one.</li>
-  
-  <li>🌱 I’m currently learning cloud computing with AWS</li>
-  
-   <li>👯 I’m looking to collaborate on python projects</li>
-  
-  <li>🤔 I’m looking for help with Cloud and Devops projects and resources</li>
-  
-  <li>🔭  I bring my strong aptitude for disciplined problem-solving, collaborative style, and strong communication skills.</li>
+### Projects worth a look
+| Project | What it shows |
+| --- | --- |
+| [aws-iam-access-analyzer-cicd](https://github.com/Elizzy01/aws-iam-access-analyzer-cicd) | A CodePipeline that lints CloudFormation and runs IAM Access Analyzer, and blocks the deploy when a policy is wrong |
+| [Continuous-Delivery-Pipeline-in-AWS](https://github.com/Elizzy01/Continuous-Delivery-Pipeline-in-AWS) | GitHub to CodeBuild to Elastic Beanstalk, with a manual approval stage |
+| [portfolio-website](https://github.com/Elizzy01/portfolio-website) | A Dockerized site deployed to Render by GitHub Actions |
+| [aws-bootcamp-cruddur-2023](https://github.com/Elizzy01/aws-bootcamp-cruddur-2023) | Containerizing a Flask and React app with Docker Compose, Postgres and DynamoDB Local |
+| [Deploying-a-Static-Website-using-AWS-S3-and-Cloudfront](https://github.com/Elizzy01/Deploying-a-Static-Website-using-AWS-S3-and-Cloudfront) | S3 static hosting behind CloudFront, with caching and invalidation |
 
-  <li>🎉🌱 Fun Fact : I'm a nature freak and I love dolphins. 🐬</li>
-</ul>
+### Tools I use
+- **Cloud:** AWS (CodePipeline, CodeBuild, CloudFormation, IAM, S3, CloudFront, Elastic Beanstalk), GCP
+- **DevOps:** Docker, GitHub Actions, Linux, Terraform, Kubernetes
+- **Backend:** Node.js, Python (Flask, Django), PostgreSQL, MySQL
 
-<!-- About me section: END -->
+### Recognition
+Generation Google Scholar (EMEA, 2025) · Medtronic Spark Scholar (2026) · Afara Initiative Bridge Fellow (2026) · WomenTech Network Global Ambassador (2023)
 
-<!-- Conecct section -->
-
-<h2>Connect with me</h3>
-    <p>
-         <a href="https://www.linkedin.com/in/elizabethogunmola/"><img src="https://img.shields.io/badge/-LinkedIn-blue?style=plastic&amp;labelColor=blue&amp;logo=LinkedIn&amp;link=www.linkedin.com/in/adeoluwa-agbakosi-687023219" alt="LinkedIn Badge"></a> 
-       <a href="https://twitter.com/elizzy_g/"><img src="https://img.shields.io/badge/-Twitter-informational?style=plastic&amp;labelColor=informational&amp;logo=Twitter&amp;link=https://twitter.com/Dev_180Memes" alt="Twitter Badge"></a>
-        <a href="mailto:elizabethogunmola01@gmail.com"><img src="https://img.shields.io/badge/-Gmail-fff?style=plastic&amp;labelColor=fff&amp;logo=Gmail&amp;link=mailto:adeoluwaagbakosi@gmail.com" alt="Gmail Badge"></a>
-   </p>
-   
- <!-- Conecct section: END -->
-
-
-
-
-
-
-
-
-
-
-
-
+### Get in touch
+[LinkedIn](https://www.linkedin.com/in/elizabethogunmola/) · [X @elizzy_g](https://twitter.com/elizzy_g)
